@@ -1,1 +1,84 @@
 
+{
+ "slides": [
+  {
+   "n": 1,
+   "kind": "cover",
+   "title": "Frilanserlik, mehnat bozori va malaka sertifikati",
+   "bg": "0F172A",
+   "has_notes": true
+  },
+  {
+   "n": 2,
+   "kind": "comparison",
+   "title": "Frilanserlikning afzalliklari va qiyinchiliklari",
+   "bg": "FFFFFF",
+   "kicker": "FRILANSERLIK MOHIYATI",
+   "icon": "trending_up",
+   "has_notes": true
+  },
+  {
+   "n": 3,
+   "kind": "cards",
+   "title": "Kompyuter operatori uchun talabgir frilans yo\u2018nalishlari",
+   "bg": "FFFBEB",
+   "kicker": "XIZMAT SOHALARI",
+   "icon": "keyboard",
+   "has_notes": true
+  },
+  {
+   "n": 4,
+   "kind": "steps",
+   "title": "Onlayn birjalarda profil ochish va ilk buyurtma",
+   "bg": "FFFFFF",
+   "kicker": "FRILANS BIRJALARI",
+   "has_notes": true
+  },
+  {
+   "n": 5,
+   "kind": "kpi_row",
+   "title": "2-darajali malaka sertifikati va rasmiy imkoniyatlar",
+   "bg": "FFFBEB",
+   "kicker": "MILLIY MALAKALAR RAMKASI",
+   "icon": "schedule",
+   "has_notes": true
+  },
+  {
+   "n": 6,
+   "kind": "table",
+   "title": "Bitiruvchi uchun asosiy ish o\u2018rinlari va talablar",
+   "bg": "FFFFFF",
+   "kicker": "KARYERA XARITASI",
+   "has_notes": true
+  },
+  {
+   "n": 7,
+   "kind": "closing",
+   "title": "10-modul xulosasi va bitiruvchi maslahati",
+   "bg": "0F172A",
+   "kicker": "DARS YAKUNI \u2022 OMAD TILAYMIZ!",
+   "has_notes": true
+  }
+ ],
+ "warnings": [],
+ "theme": {
+  "bg_dark": "0F172A",
+  "bg_light": "FFFFFF",
+  "tint": "FFFBEB",
+  "accent": "B45309",
+  "accent2": "0F766E",
+  "text": "0F172A",
+  "muted": "475569",
+  "on_dark": "FFFFFF",
+  "on_dark_muted": "CBD5E1",
+  "display_font": "Cambria",
+  "body_font": "Calibri",
+  "card_style": "tint",
+  "radius": 0.12,
+  "footer": "10-MODUL \u2022 Kompyuter operatori (10\u201311-sinf, 204 soatlik dastur)",
+  "page_numbers": true,
+  "kicker_numbering": false,
+  "alternate_tint_slides": true,
+  "size": "16:9"
+ }
+}
