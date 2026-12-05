@@ -1,0 +1,1 @@
+# Kompyuter_oteratori_oquvwebsayt
