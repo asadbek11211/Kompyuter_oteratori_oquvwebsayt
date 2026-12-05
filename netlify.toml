@@ -1,0 +1,32 @@
+# Netlify konfiguratsiya fayli — "Kompyuter operatori" kasbiy ta'lim portali
+# Hech qanday build bosqichi talab qilinmaydi (sof HTML5 + Tailwind CDN + Vanilla JS)
+
+[build]
+  publish = "."
+  command = ""
+
+# Barcha sahifalar uchun xavfsizlik sarlavhalari
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# CSS va JS fayllarni keshlash (tez yuklanish uchun)
+[[headers]]
+  for = "/styles.css"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/script.js"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+# Noto'g'ri URL manzillarini asosiy sahifaga yo'naltirish
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

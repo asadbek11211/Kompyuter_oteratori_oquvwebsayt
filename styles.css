@@ -1,0 +1,85 @@
+/* ==========================================================================
+   Kompyuter Operatori — 204 soatlik Nazariy Qo'llanma (Elektron Darslik)
+   Toza, chalg'ituvchi oynalarsiz akademik o'qish uslubi
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Skrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+
+/* Darslik matn o'lchami boshqaruvi */
+.reading-body {
+  font-size: var(--reading-font-size, 16px);
+  line-height: 1.78;
+}
+
+.reading-body p {
+  margin-bottom: 0.9rem;
+}
+
+.reading-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* Silliq progress */
+.progress-fill {
+  transition: width 0.35s ease;
+}
+
+/* Collapsible details (o'z-o'zini tekshirish savollari uchun) */
+details > summary {
+  list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] .summary-chevron {
+  transform: rotate(180deg);
+}
+
+.summary-chevron {
+  transition: transform 0.2s ease;
+}
+
+/* Chop etish (Print / PDF) rejimi */
+@media print {
+  header,
+  aside,
+  #mobile-sidebar-backdrop,
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}
